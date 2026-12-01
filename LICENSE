@@ -1,21 +1,32 @@
-﻿MIT License
+﻿SMaterials, ESP32-C3 firmware, PC
+application source code, and compiled installers ("the Work").
 
-Copyright (c) 2026 Soumyajit (N0aim)
+2. PERMITTED PERSONAL & NON-COMMERCIAL USE
+You are permitted to download, 3D-print, fabricate, assemble, modify, and use
+the Work strictly for personal, educational, hobbyist, or non-commercial
+research purposes free of charge, provided that:
+  (a) You retain this copyright notice and license text in all copies or
+      substantial portions of the Work; and
+  (b) You provide clear attribution to Soumyajit Mukherjee (N0aim) and link
+      back to the original repository.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+3. COMMERCIAL RESTRICTIONS & ROYALTY REQUIREMENT
+You may NOT sell, manufacture for sale, distribute as part of a commercial kit
+or product, offer as a paid service, or otherwise exploit the Work (or any
+derivative hardware, firmware, or software based on it) for commercial gain
+without prior written permission and a signed royalty / commercial licensing
+agreement with the Copyright Holder.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+4. COMMERCIAL LICENSING, ROYALTIES & INQUIRIES
+To request permission to sell assembled units, kits, PCBs, or derivatives, or
+to discuss royalty terms and technical information, contact the author:
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+  - Email:    soumyajitmukherjee0201@gmail.com
+  - Discord:  N0aim #b737_max
+  - WhatsApp: +91 8910238841
+
+5. DISCLAIMER OF WARRANTY & LIMITATION OF LIABILITY
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. IN NO EVENT SHALL THE AUTHOR OR COPYRIGHT HOLDER BE LIABLE FOR ANY
+CLAIM, DAMAGES, PERSONAL INJURY, BATTERY/ELECTRICAL HAZARD, OR OTHER LIABILITY
+ARISING FROM THE FABRICATION, ASSEMBLY, OR USE OF THE WORK.
