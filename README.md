@@ -18,7 +18,7 @@ An open-source, rechargeable **20 kg precision load cell scale** powered by an *
 ## Quick Start
 1. **Hardware & Enclosure:** Print the parts in [`STLs/`](STLs/), gather components from [`BOM/BOM.md`](BOM/BOM.md), and follow [`Manual/ASSEMBLY_MANUAL.md`](Manual/ASSEMBLY_MANUAL.md).
 2. **Flash Firmware:** Open the [`Firmware/`](Firmware/) folder in **VS Code + PlatformIO** and click **Upload**.
-3. **Launch PC App:** Download `N0aim Precision Scale Lab-1.0.0-win64.msi` from **[Releases](../../releases)**, or run from source:
+3. **Launch PC App:** Download `Precision Scale Lab-1.0.0-win64.msi` from **[Releases](../../releases)**, or run from source:
    ```bash
    cd Software
    pip install -r requirements.txt
@@ -34,4 +34,5 @@ This project is released under a **[Non-Commercial & Commercial Royalty License]
 - **Email:** soumyajitmukherjee0201@gmail.com
 - **Discord:** `N0aim #b737_max`
 - **WhatsApp:** +91 8910238841
+
 

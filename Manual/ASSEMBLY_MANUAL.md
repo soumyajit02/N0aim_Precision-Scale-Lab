@@ -44,3 +44,4 @@
 3. **Battery & 5.00 V Boost Regulation:** Connect the 21700 holder to TP4056 `B+`/`B-`, route `OUT+` through your 6-pin DPDT toggle switch to MT3608 `VIN+`, and adjust the MT3608 potentiometer to **exactly `5.00 V`** before connecting the ESP32-C3, LCD, or HX711.
 4. **Voltage Dividers:** Wire `100 kOhm` (TP4056 `OUT+` to `GPIO 1`) and `100 kOhm` (`GPIO 1` to `GND`) for battery monitoring. Wire `56 kOhm` (TP4056 `IN+` to `GPIO 10`) and `100 kOhm` (`GPIO 10` to `GND`) for charge detection.
 5. **Load Cell & Calibration:** Fasten the Phaeton CZL-611N beam using the `M5 x 20 mm` button head screws, wire Red to `E+`, Black to `E-`, White to `A-`, Green to `A+`, and run the 2-step calibration from the LCD menu or PC app.
+
