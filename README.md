@@ -1,6 +1,6 @@
-﻿# N0aim Precision Scale Lab
+﻿# Precision Scale Lab
 
-![N0aim Precision Scale Hero](Images/hero_scale.jpg)
+![Precision Scale Hero](Images/hero_scale.jpg)
 
 An open-source, rechargeable **20 kg precision load cell scale** powered by an **ESP32-C3 Super Mini** and **HX711** 24-bit ADC, paired with a standalone **Python PC Telemetry & CSV Impulse Analyzer** desktop suite.
 
@@ -34,3 +34,4 @@ This project is released under a **[Non-Commercial & Commercial Royalty License]
 - **Email:** soumyajitmukherjee0201@gmail.com
 - **Discord:** `N0aim #b737_max`
 - **WhatsApp:** +91 8910238841
+
