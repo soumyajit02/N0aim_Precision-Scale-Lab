@@ -1,0 +1,19 @@
+﻿# PlatformIO & VS Code
+.pio/
+.vscode/
+
+# Python & cx_Freeze Build Outputs
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.msi
+*.egg-info/
+
+# Local Logs & OS Files
+N0aim_Scale_Logs/
+*.csv
+.DS_Store
+Thumbs.db
+
+scale_logs/
